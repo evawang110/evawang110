@@ -1,6 +1,6 @@
 # Hi, I'm Eva 👋
 
-First-class Accounting & Finance graduate from the University of Warwick, with a year's actuarial experience on the reserving team at Liberty Specialty Markets.
+First-class Accounting & Finance graduate from the University of Warwick, with a year's actuarial experience in the reserving team at Liberty Specialty Markets.
 
 I build Python models and AI-assisted tools for finance and insurance. I'm currently developing agentic workflows with Claude Code that turn everyday business tasks, such as pricing a policy or analysing claims, into working tools.
 
